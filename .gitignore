@@ -1,0 +1,5 @@
+data/raw/oulad/
+data/raw/oulad_uci.zip
+output/*.pkl
+__pycache__/
+.DS_Store
